@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.7.0",
-    "notes":  "NoteBuddy v1.7.0 Studio Release: HiDPI 144Hz desktop engine, smooth highlighter \u0026 pen, folders, tabs, Word PDF Studio, multi-select move, and movable text.",
-    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.0-update.zip"
+    "version":  "1.7.1",
+    "notes":  "NoteBuddy v1.7.1: NoteBuddy is now a Desktop App! Includes crisp HiDPI 144Hz rendering and built-in automatic GitHub updates.",
+    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.1-update.zip"
 }
