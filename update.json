@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.7.1.1",
-    "notes":  "NoteBuddy v1.7.1.1 Hotfix: Auto Stylus-Only on Android, fixed pen/typing scroll \u0026 touch bugs, 2-finger Undo / 3-finger Redo gestures, locked official update channel, and smoother 144Hz performance.",
-    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.1.1-update.zip"
+    "version":  "1.7.1.2",
+    "notes":  "NoteBuddy v1.7.1.2 Hotfix: Fixed Android freezing \u0026 M-Pencil writing in Stylus Only mode, added silky 1-finger inertia scrolling, fixed 2-finger Undo / 3-finger Redo gestures, and enabled instant update detection.",
+    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.1.2-update.zip"
 }
