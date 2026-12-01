@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.7.3",
-    "notes":  "Merry Christmas! Welcome to NoteBuddy v1.7.3: Cozy Christmas Theme (auto-enabled in the new Themes menu), Smart Shape Recognition (Square, Circle, Triangle, Star \u0026 more), Highlighter 2.0 showcase, and all-new Pop/Rap Official Trailer.",
-    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.3-update.zip"
+    "version":  "1.7.3.1",
+    "notes":  "Hotfix v1.7.3.1: Fixed Highlighter 2.0 live clip, resizable/movable/recolorable shapes \u0026 Lasso, instant trailer audio, ultra-low-latency M-Pencil \u0026 Windows Graphic Pencil ink, faster Edit PDF \u0026 19 typing fonts",
+    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.3.1-update.zip"
 }
