@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.7.3.1",
-    "notes":  "Hotfix v1.7.3.1: Fixed Highlighter 2.0 live clip, resizable/movable/recolorable shapes \u0026 Lasso, instant trailer audio, ultra-low-latency M-Pencil \u0026 Windows Graphic Pencil ink, faster Edit PDF \u0026 19 typing fonts",
-    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.3.1-update.zip"
+    "version":  "1.7.4",
+    "notes":  "v1.7.4: 1:1 pointer-locked 144Hz ink, new Ballpoint Pen \u0026 shaded Graphite Pencil, 400% zoom clarity, Smart Note Resume, 50% auto-page, Desktop Full Screen (F11), Duck Buddy 2.0 (6 poses \u0026 4 spots), Low-RAM \u0026 adaptive Android battery saver.",
+    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.4-update.zip"
 }
