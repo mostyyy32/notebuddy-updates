@@ -1,5 +1,5 @@
 ﻿{
-    "version":  "1.7.5",
-    "notes":  "v1.7.5 Polish: Laser \u0026 Tape Studios, Smooth Masking Tape, Visual Cover Gallery, Fixed Calligraphy Pen, Pro Sci-Calc \u0026 Optimized Audio Sync.",
-    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.5-update.zip"
+    "version":  "1.7.6",
+    "notes":  "v1.7.6: Fixed 3D Book Flip Mode (animation crash, backward flip \u0026 aspect ratio), removed covers for crisp thumbnails, plus Laser \u0026 Tape Studios, Calligraphy fix, Pro Sci-Calc \u0026 Optimized Audio Sync.",
+    "zipUrl":  "https://raw.githubusercontent.com/mostyyy32/notebuddy-updates/main/NoteBuddy-v1.7.6-update.zip"
 }
